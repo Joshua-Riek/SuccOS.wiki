@@ -15,13 +15,13 @@ Convert the block into a segment and offset address
 
 ## memAddressToBlock
 Convert the segment and offset address into a block
-* IN: `ES:DI` = Pointer to address
+* IN: `ES:DI` = Pointer to memory address
 * OUT: `CX` = Block corresponding to the address
 
 ## memAllocNextBlock
 Allocate the next available block in memory
 * IN: `Nothing`
-* OUT: `ES:DI, CF` = Pointer to allocated memory (512 bytes), Carry flag set on error
+* OUT: `ES:DI, CF` = Pointer to memory address, Carry flag set on error
 
 ## memAllocBlocks
 Allocate the next available blocks in memory
