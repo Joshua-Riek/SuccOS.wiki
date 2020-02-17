@@ -7,7 +7,7 @@
 * [memory](Memory-Functions)
 * [serial](Serial-Functions)
 * [string](String/Functions)
-* [video](Video/Functions.md)
+* [video](Video-Functions.md)
 
 # Cmos
 
