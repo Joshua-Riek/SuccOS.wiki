@@ -2,7 +2,19 @@
 ## [Cli Functions](Cli-Functions)
 
 Functions relating to the file [`cli.asm`](https://github.com/Joshua-Riek/SuccOS/blob/master/src/cli.asm)
-TODO
+* [cliLoop](Cli-Functions#cliLoop) - Main loop for the command line interface
+* [doDir](Cli-Functions#doDir) - Command to show the contents of the a directory
+* [doRename](Cli-Functions#doRename) - Command to rename a file
+* [doDel](Cli-Functions#doDel) - Command to delete a file
+* [doType](Cli-Functions#doType) - Command to show the contents of a file
+* [doCopy](Cli-Functions#doCopy) - Command to copy one file to another
+* [doCls](Cli-Functions#doCls) - Command to clear the screen
+* [doTime](Cli-Functions#doTime) - Command to show the system time
+* [doDate](Cli-Functions#doDate) - Command to show the system date
+* [doHelp](Cli-Functions#doHelp) - Command to display the available cli commands
+* [doCd](Cli-Functions#doCd) - Command to change the current directory
+* [doMd](Cli-Functions#doMd) - Command to make a new directory
+* [doRd](Cli-Functions#) - Command to remove a directory
 
 ## [Cmos Functions](Cmos-Functions)
 
@@ -42,7 +54,7 @@ TODO
 
 Functions relating to the file [`memory.asm`](https://github.com/Joshua-Riek/SuccOS/blob/master/src/memory.asm)
 * [setupMemory](Memory-Functions#setupMemory) - Get the inital low memory and allocate areas into the memory map
-* [memBytesToBlocks32](Memory-Functions#memBytesToBlocks32) - Calculate how many blocks are required to allocate from the size in bytes
+* [memBytesToBlocks32](Memory-Functions#memBytesToBlocks32) - Calculate how many blocks from the size in bytes
 * [memBlockToAddress](Memory-Functions#memBlockToAddress) - Convert the block into a segment and offset address
 * [memAddressToBlock](Memory-Functions#memAddressToBlock) - Convert the segment and offset address into a block
 * [memAllocNextBlock](Memory-Functions#memAllocNextBlock) - Allocate the next available block in memory
