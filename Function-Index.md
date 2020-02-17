@@ -9,9 +9,9 @@
 * [string](/String/Functions.md)
 * [video](./Video-Functions.md)
 
-[link][Video-Functions.md]
+[[Cmos Functions#cmosRead]]
 # Cmos
-[cmos][[Cmos-Functions]]
+[cmos][[Cmos Functions]]
 [vid[Video-functions]]
 Functions relating to the CMOS
 * [cmosRead](Cmos-Functions.md#cmosRead) - Read the contents from a chosen CMOS register
