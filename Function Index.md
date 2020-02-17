@@ -5,9 +5,9 @@
 * [kernel](Kernel.md)
 * [keyboard](Keyboard.md)
 * [memory](Memory.md)
-* [serial](Serial.md)
-* [string](String.md)
-* [video](Video.md)
+* [serial]('Serial Functions.md')
+* [string]("String Functions.md")
+* [video](Video Functions.md)
 
 # Cmos
 
@@ -17,4 +17,4 @@ Functions relating to the CMOS
 * [cmosReadDate](Cmos Functions.md#cmosReadDate) Get the system date from the CMOS
 * [cmosReadTime](Cmos Functions.md#cmosReadTime) Get the system time from the CMOS
 * [cmosDelay](Cmos Functions.md#cmosDelay) Use the CMOS to wait a period of time in seconds
-* [bcd](CmosFunctions.md#bcd) Convert a value into a binary-coded decimal (BCD)
+* [bcd]('Cmos Functions.md#bcd') Convert a value into a binary-coded decimal (BCD)
