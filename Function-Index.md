@@ -6,10 +6,10 @@
 * [keyboard](Keyboard-Functions)
 * [memory](Memory-Functions)
 * [serial](Serial-Functions)
-* [string](/String/Functions.md)
+* [string](.//String/Functions.md)
 * [video](./Video-Functions)
 
-
+[here](Home.md)
 
 # Cmos
 [cmos][[Cmos Functions]]
