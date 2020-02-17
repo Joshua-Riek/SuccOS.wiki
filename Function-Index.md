@@ -6,16 +6,13 @@
 * [keyboard](Keyboard-Functions)
 * [memory](Memory-Functions)
 * [serial](Serial-Functions)
-* [string](.//String/Functions.md)
-* [video](./Video-Functions)
+* [string](String-Functions)
+* [video](Video-Functions)
 
-[here](Home.md)
+## [Cmos Functions](Cmos-Functions)
 
-# Cmos
-[cmos][[Cmos Functions]]
-[vid[Video-functions]]
 Functions relating to the CMOS
-* [cmosRead](Cmos-Functions.md#cmosRead) - Read the contents from a chosen CMOS register
+* [cmosRead](Cmos-Functions#cmosRead) - Read the contents from a chosen CMOS register
 * [cmosWrite](Cmos-Functions#cmosWrite) - Write to the chosen CMOS register
 * [cmosReadDate](Cmos-Functions#cmosReadDate) Get the system date from the CMOS
 * [cmosReadTime](Cmos-Functions#cmosReadTime) Get the system time from the CMOS

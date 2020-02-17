@@ -1,1 +1,1 @@
-Welcome to the SuccOS wiki!
+# Welcome to the SuccOS wiki!
