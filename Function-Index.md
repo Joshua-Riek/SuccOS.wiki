@@ -11,8 +11,8 @@
 
 [link][Video-Functions.md]
 # Cmos
-[[cmos]]
-[[video-functions.md]]
+[[Cmos-Functions]]
+[[Video-functions]]
 Functions relating to the CMOS
 * [cmosRead](Cmos-Functions.md#cmosRead) - Read the contents from a chosen CMOS register
 * [cmosWrite](Cmos-Functions#cmosWrite) - Write to the chosen CMOS register
