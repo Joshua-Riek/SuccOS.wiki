@@ -9,7 +9,11 @@
 * [string](/String/Functions.md)
 * [video](./Video-Functions.md)
 
-[[Cmos Functions#cmosRead]]
+
+[foo]([[Cmos Functions#cmosRead]])
+[foo]([[Cmos Functions#cmosRead]])
+[foo][[Cmos Functions#cmosRead]]
+[foo]([[Cmos Functions#cmosRead]])
 # Cmos
 [cmos][[Cmos Functions]]
 [vid[Video-functions]]
