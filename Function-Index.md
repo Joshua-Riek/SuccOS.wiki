@@ -46,7 +46,13 @@ TODO
 ## [Serial Functions](Serial-Functions)
 
 Functions relating to the file [`serial.asm`](https://github.com/SpookyVerkauferin/SuccOS/blob/master/src/serial.asm)
-TODO
+* [initSerial](Serial-Functions#initSerial) - Setup the serial (com1) port
+* [writeSerial](Serial-Functions#writeSerial) - Write some data to the serial port
+* [readSerial](Serial-Functions#readSerial) - Read some data from the serial port
+* [writeSerialStr](Serial-Functions#writeSerialStr) - Write a string to the serial port
+* [writeSerialNumPadding32](Serial-Functions#writeSerialNumPadding32) - Write a formatted number to the serial port
+
+
 ## [String Functions](String-Functions)
 
 Functions relating to the file [`string.asm`](https://github.com/SpookyVerkauferin/SuccOS/blob/master/src/string.asm)
