@@ -33,16 +33,37 @@ TODO
 ## [Fat Functions](Fat-Functions)
 
 Functions relating to the file [`fat.asm`](https://github.com/SpookyVerkauferin/SuccOS/blob/master/src/fat.asm)
-TODO
+* [readClustersFAT12](Fat-Functions#readClustersFAT12) - Read the data from FAT12 clusters into memory
+* [readClustersFAT16](Fat-Functions#readClustersFAT16) - Read the data from FAT16 clusters into memory
+* [readClusters](Fat-Functions#readClusters) - Use FAT12 or FAT16, then read the clusters from the disk
+* [removeClustersFAT12](Fat-Functions#removeClustersFAT12) - Remove FAT12 clusters from the FAT table
+* [removeClustersFAT16](Fat-Functions#removeClustersFAT16) - Remove FAT16 clusters from the FAT table
+* [removeClusters](Fat-Functions#removeClusters) - Determine to use FAT12 or FAT16, then remove the clusters from the FAT
+* [writeClustersFAT12](Fat-Functions#writeClustersFAT12) - Write new FAT12 clusters and data to the disk
+* [writeClustersFAT16](Fat-Functions#writeClustersFAT16) - Write new FAT16 clusters and data to the disk
+* [writeClusters](Fat-Functions#writeClusters) - Determine to use FAT12 or FAT16, then write clusters to the disk
 
 ## [Kernel Functions](Kernel-Functions)
 
 Functions relating to the file [`kernel.asm`](https://github.com/SpookyVerkauferin/SuccOS/blob/master/src/kernel.asm)
+
 TODO
+
 ## [Memory Functions](Memory-Functions)
 
 Functions relating to the file [`memory.asm`](https://github.com/SpookyVerkauferin/SuccOS/blob/master/src/memory.asm)
-TODO
+* [setupMemory](Memory-Functions#setupMemory) - Get the inital low memory and allocate areas into the memory map
+* [memBytesToBlocks32](Memory-Functions#memBytesToBlocks32) - Calculate how many blocks are required to allocate from the size in bytes
+* [memBlockToAddress](Memory-Functions#memBlockToAddress) - Convert the block into a segment and offset address
+* [memAddressToBlock](Memory-Functions#memAddressToBlock) - Convert the segment and offset address into a block
+* [memAllocNextBlock](Memory-Functions#memAllocNextBlock) - Allocate the next available block in memory
+* [memAllocBlocks](Memory-Functions#memAllocBlocks) - Allocate the next available blocks in memory
+* [memAllocBytes](Memory-Functions#memAllocBytes) - Allocate the next available bytes in memory
+* [memFreeBlock](Memory-Functions#memFreeBlock) - Free the block in memory related to the address
+* [memFreeBlocks](Memory-Functions#memFreeBlocks) - Free the blocks in memory related to the address 
+* [memFreeBytes](Memory-Functions#memFreeBytes) - Free the bytes in memory related to the address
+* [allocMemAddress](Memory-Functions#allocMemAddress) - Manually allocate an address into memory
+
 ## [Serial Functions](Serial-Functions)
 
 Functions relating to the file [`serial.asm`](https://github.com/SpookyVerkauferin/SuccOS/blob/master/src/serial.asm)
