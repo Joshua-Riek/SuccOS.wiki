@@ -34,3 +34,24 @@ TODO
 
 Functions relating to the file [`fat.asm`](https://github.com/SpookyVerkauferin/SuccOS/blob/master/src/fat.asm)
 TODO
+
+## [Kernel Functions](Kernel-Functions)
+
+Functions relating to the file [`kernel.asm`](https://github.com/SpookyVerkauferin/SuccOS/blob/master/src/kernel.asm)
+TODO
+## [Memory Functions](Memory-Functions)
+
+Functions relating to the file [`memory.asm`](https://github.com/SpookyVerkauferin/SuccOS/blob/master/src/memory.asm)
+TODO
+## [Serial Functions](Serial-Functions)
+
+Functions relating to the file [`serial.asm`](https://github.com/SpookyVerkauferin/SuccOS/blob/master/src/serial.asm)
+TODO
+## [String Functions](String-Functions)
+
+Functions relating to the file [`string.asm`](https://github.com/SpookyVerkauferin/SuccOS/blob/master/src/string.asm)
+TODO
+## [Video Functions](Video-Functions)
+
+Functions relating to the file [`video.asm`](https://github.com/SpookyVerkauferin/SuccOS/blob/master/src/video.asm)
+TODO
