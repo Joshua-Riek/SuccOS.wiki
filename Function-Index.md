@@ -47,8 +47,7 @@ Functions relating to the file [`fat.asm`](https://github.com/Joshua-Riek/SuccOS
 ## [Kernel Functions](Kernel-Functions)
 
 Functions relating to the file [`kernel.asm`](https://github.com/Joshua-Riek/SuccOS/blob/master/src/kernel.asm)
-
-TODO
+* [entryPoint](Kernel-Functions#entryPoint) - Primary entrypoint into the operating system
 
 ## [Memory Functions](Memory-Functions)
 
