@@ -2,7 +2,7 @@
 Converts a 32-bit number and base to a string
 * IN: `DS:SI, AX:DX, BX` = Pointer to string buffer, 32-bit number, Base of number
 * OUT: `DS:SI` = Pointer now contains a string
-
+[foobar](https://github.com/SpookyVerkauferin/SuccOS/wiki/Video-Functions)
 ### atoi
 Converts a string and base to a 16-bit number
 * IN: `DS:SI, BX` = Pointer to string buffer, Base of number
