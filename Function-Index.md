@@ -56,8 +56,30 @@ Functions relating to the file [`serial.asm`](https://github.com/SpookyVerkaufer
 ## [String Functions](String-Functions)
 
 Functions relating to the file [`string.asm`](https://github.com/SpookyVerkauferin/SuccOS/blob/master/src/string.asm)
-TODO
+* [itoa](String-Functions#itoa) - Converts a 32-bit number and base to a string
+* [atoi](String-Functions#atoi) - Converts a string and base to a 16-bit number
+* [convertFilename83](String-Functions#convertFilename83) - Convert the filename into a fat formatted filename (8.3 format)
+* [padStr](String-Functions#padStr) - Pad a string with Ascii characters
+* [parseStr](String-Functions#parseStr) - Split the string into tokens
+* [strCmp](String-Functions#strCmp) - Checks to see if the two passed strings are equal to each other or not
+* [strLen](String-Functions#strLen) - Get the length of a string
+* [charToLower](String-Functions#charToLower) - Convert an Acsii letter to a lowercase character
+* [charToUpper](String-Functions#charToUpper) - Convert an Acsii letter to a uppercase character
+
 ## [Video Functions](Video-Functions)
 
 Functions relating to the file [`video.asm`](https://github.com/SpookyVerkauferin/SuccOS/blob/master/src/video.asm)
 TODO
+* [setupVideo](Video-Functions#setupVideo) - Get the cursor position from the BIOS, then save for use
+* [videoWriteChar](Video-Functions#videoWriteChar) - Write a character into video memory
+* [videoWriteStr](Video-Functions#videoWriteStr) - Write a string into video memory
+* [videoWriteNumPadding32](Video-Functions#videoWriteNumPadding32) - Write a 32-bit number into video memory with padding
+* [videoWriteNumPadding](Video-Functions#videoWriteNumPadding) - Write a 16-bit number into video memory with padding
+* [videoWriteNum32](Video-Functions#videoWriteNum32) - Write a 32-bit number into video memory
+* [videoWriteNum](Video-Functions#videoWriteNum) - Write a 16-bit number into video memory
+* [videoScroll](Video-Functions#videoScroll) - Scroll the screen up one line, if cursor is on the last available line.
+* [videoClearScreen](Video-Functions#videoClearScreen) - Clear the screen of text
+* [videoSaveScreen](Video-Functions#videoSaveScreen) - Save the contents of the screen into memory
+* [videoRestoreScreen](Video-Functions#videoRestoreScreen) - Restore the contents of the screen from memory
+* [videoUpdateBiosCur](Video-Functions#videoUpdateBiosCur) - Update the BIOS cursor
+* [videoUpdateCur](Video-Functions#videoUpdateCur) - Update the hardware cursor

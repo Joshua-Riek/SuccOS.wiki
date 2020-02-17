@@ -19,7 +19,7 @@ Pad a string with Ascii characters
 * OUT: `ES:DI` = Pointer now contains the padded string
 
 ### parseStr
-Split the string into tokens.
+Split the string into tokens
 * IN: `DS:SI` = Pointer to string for parsing 
 * OUT: `AX, BX, CX, DX` = Pointer to token 1, Pointer to token 2, Pointer to token 3, pointer to token 4
 
