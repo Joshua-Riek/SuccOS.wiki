@@ -6,11 +6,13 @@
 * [keyboard](Keyboard-Functions)
 * [memory](Memory-Functions)
 * [serial](Serial-Functions)
-* [string](String/Functions)
-* [video](Video-Functions.md)
+* [string](/String/Functions.md)
+* [video](./Video-Functions.md)
 
+[link][Video-Functions.md]
 # Cmos
-
+[[cmos]]
+[[video-functions.md]]
 Functions relating to the CMOS
 * [cmosRead](Cmos-Functions.md#cmosRead) - Read the contents from a chosen CMOS register
 * [cmosWrite](Cmos-Functions#cmosWrite) - Write to the chosen CMOS register
