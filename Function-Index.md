@@ -61,13 +61,13 @@ Functions relating to the file [`disk.asm`](https://github.com/Joshua-Riek/SuccO
 Functions relating to the file [`fat.asm`](https://github.com/Joshua-Riek/SuccOS/blob/master/src/fat.asm)
 * [readClustersFAT12](Fat-Functions#readClustersFAT12) - Read the data from FAT12 clusters into memory
 * [readClustersFAT16](Fat-Functions#readClustersFAT16) - Read the data from FAT16 clusters into memory
-* [readClusters](Fat-Functions#readClusters) - Use FAT12 or FAT16, then read the clusters from the disk
+* [readClusters](Fat-Functions#readClusters) - Use FAT12 or FAT16, then read the clusters
 * [removeClustersFAT12](Fat-Functions#removeClustersFAT12) - Remove FAT12 clusters from the FAT table
 * [removeClustersFAT16](Fat-Functions#removeClustersFAT16) - Remove FAT16 clusters from the FAT table
-* [removeClusters](Fat-Functions#removeClusters) - Determine to use FAT12 or FAT16, then remove the clusters from the FAT
+* [removeClusters](Fat-Functions#removeClusters) - Determine to use FAT12 or FAT16, then remove the clusters
 * [writeClustersFAT12](Fat-Functions#writeClustersFAT12) - Write new FAT12 clusters and data to the disk
 * [writeClustersFAT16](Fat-Functions#writeClustersFAT16) - Write new FAT16 clusters and data to the disk
-* [writeClusters](Fat-Functions#writeClusters) - Determine to use FAT12 or FAT16, then write clusters to the disk
+* [writeClusters](Fat-Functions#writeClusters) - Determine to use FAT12 or FAT16, then write the clusters
 
 ## [Kernel Functions](Kernel-Functions)
 
@@ -104,10 +104,10 @@ Functions relating to the file [`serial.asm`](https://github.com/Joshua-Riek/Suc
 Functions relating to the file [`string.asm`](https://github.com/Joshua-Riek/SuccOS/blob/master/src/string.asm)
 * [itoa](String-Functions#itoa) - Converts a 32-bit number and base to a string
 * [atoi](String-Functions#atoi) - Converts a string and base to a 16-bit number
-* [convertFilename83](String-Functions#convertFilename83) - Convert the filename into a fat formatted filename (8.3 format)
+* [convertFilename83](String-Functions#convertFilename83) - Convert the filename into a fat formatted filename
 * [padStr](String-Functions#padStr) - Pad a string with Ascii characters
 * [parseStr](String-Functions#parseStr) - Split the string into tokens
-* [strCmp](String-Functions#strCmp) - Checks to see if the two passed strings are equal to each other or not
+* [strCmp](String-Functions#strCmp) - Checks to see if the two passed strings are equal
 * [strLen](String-Functions#strLen) - Get the length of a string
 * [charToLower](String-Functions#charToLower) - Convert an Acsii letter to a lowercase character
 * [charToUpper](String-Functions#charToUpper) - Convert an Acsii letter to a uppercase character

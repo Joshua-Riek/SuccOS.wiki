@@ -1,3 +1,6 @@
-# Welcome to the SuccOS wiki!
 
-This is in progress, but please see the [`Function-Index`](Function-Index) for documentation.
+## Resources
+* [Getting Started](Getting-Started)
+* [Function Reference](Function-Index)
+* [Releases](https://github.com/Joshua-Riek/SuccOS/releases/)
+* [Changelog](https://github.com/Joshua-Riek/SuccOS/blob/master/changelog.org)
