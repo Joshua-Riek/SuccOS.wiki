@@ -29,7 +29,32 @@ Functions relating to the file [`cmos.asm`](https://github.com/Joshua-Riek/SuccO
 ## [Disk Functions](Disk-Functions)
 
 Functions relating to the file [`disk.asm`](https://github.com/Joshua-Riek/SuccOS/blob/master/src/disk.asm)
-TODO
+* [setupDisk](Disk-Functions#setupDisk) - Setup values for the bios paramater block
+* [readSectors](Disk-Functions#readSectors) - Read sectors from the disk
+* [writeSectors](Disk-Functions#writeSectors) - Write sectors to the disk
+* [loadCwd](Disk-Functions#loadCwd) - Allocate and load the cwd
+* [unloadCwd](Disk-Functions#unloadCwd) - Unallocate and free the cwd
+* [readCwd](Disk-Functions#readCwd) - Read the cwd into memory
+* [writeCwd](Disk-Functions#writeCwd) - Write the cwd to the disk
+* [allocCwd](Disk-Functions#allocCwd) - Allocate the cwd into memory
+* [freeCwd](Disk-Functions#freeCwd) - Free the cwd from memory
+* [loadFat](Disk-Functions#loadFat) - Allocate and load the FAT
+* [unloadFat](Disk-Functions#unloadFat) - Unallocate and free the FAT
+* [readFat](Disk-Functions#readFat) - Read the FAT into memory
+* [writeFat](Disk-Functions#writeFat) - Write the FAT to the disk
+* [allocFat](Disk-Functions#allocFat) - Allocate the FAT into memory
+* [freeFat](Disk-Functions#freeFat) - Free the FAT from memory
+* [searchDir](Disk-Functions#searchDir) - Search a loaded dir for an 8.3 filename
+* [changeDir](Disk-Functions#changeDir) - Change and set the cwd
+* [createDir](Disk-Functions#createDir) - Create an empty directory
+* [removeDir](Disk-Functions#removeDir) - Remove an empty directory
+* [fileSize](Disk-Functions#fileSize) - Get the size of a file
+* [fileExists](Disk-Functions#fileExists) - Check to see if a file exists
+* [createFile](Disk-Functions#createFile) - Create an empty file
+* [renameFile](Disk-Functions#renameFile) - Rename an existing file 
+* [deleteFile](Disk-Functions#deleteFile) - Delete a single file
+* [readFile](Disk-Functions#readFile) - Read the contents of a file
+* [writeFile](Disk-Functions#writeFile) - Write data to a file
 
 ## [Fat Functions](Fat-Functions)
 
@@ -90,7 +115,6 @@ Functions relating to the file [`string.asm`](https://github.com/Joshua-Riek/Suc
 ## [Video Functions](Video-Functions)
 
 Functions relating to the file [`video.asm`](https://github.com/Joshua-Riek/SuccOS/blob/master/src/video.asm)
-TODO
 * [setupVideo](Video-Functions#setupVideo) - Get the cursor position from the BIOS, then save for use
 * [videoWriteChar](Video-Functions#videoWriteChar) - Write a character into video memory
 * [videoWriteStr](Video-Functions#videoWriteStr) - Write a string into video memory
