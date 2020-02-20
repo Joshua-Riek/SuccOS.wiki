@@ -1,6 +1,3 @@
-layout: page
-title: "PAGE TITLE"
-permalink: /URL-PATH/
 
 ## [Cli Functions](Cli-Functions)
 
