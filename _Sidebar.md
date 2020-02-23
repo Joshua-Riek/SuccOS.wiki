@@ -11,7 +11,9 @@
 * [Disk](Disk-Functions)
 * [Fat](Fat-Functions)
 * [Kernel](Kernel-Functions)
+* [Keyboard](Keyboard-Functions)
 * [Memory](Memory-Functions)
 * [Serial](Serial-Functions)
 * [String](String-Functions)
 * [Video](Video-Functions)
+
