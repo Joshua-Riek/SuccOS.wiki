@@ -1,19 +1,35 @@
 ### SuccOS
-* [Home](Home)
-* [Getting Started](Getting-Started)
-* [Releases](https://github.com/Joshua-Riek/SuccOS/releases/)
-* [Changelog](https://github.com/Joshua-Riek/SuccOS/blob/master/changelog.org)
+* [Home]
+* [Getting Started]
+* [Releases]
+* [Changelog]
+
+### [Function Index]
+* [Cli]
+* [Cmos]
+* [Disk]
+* [Fat]
+* [Kernel]
+* [Keyboard]
+* [Memory]
+* [Serial]
+* [String]
+* [Video]
 
 
-### [Function Index](Function-Index)
-* [Cli](Cli-Functions)
-* [Cmos](Cmos-Functions)
-* [Disk](Disk-Functions)
-* [Fat](Fat-Functions)
-* [Kernel](Kernel-Functions)
-* [Keyboard](Keyboard-Functions)
-* [Memory](Memory-Functions)
-* [Serial](Serial-Functions)
-* [String](String-Functions)
-* [Video](Video-Functions)
+[Home]: Home
+[Getting Started]: Getting-Started
+[Releases]: https://github.com/Joshua-Riek/SuccOS/releases/
+[Changelog]: https://github.com/Joshua-Riek/SuccOS/blob/master/changelog.org
 
+[Function Index]: Function-Index
+[Cli]: Cli-Functions
+[Cmos]: Cmos-Functions
+[Disk]: Disk-Functions
+[Fat]: Fat-Functions
+[Kernel]: Kernel-Functions
+[Keyboard]: Keyboard-Functions
+[Memory]: Memory-Functions
+[Serial]: Serial-Functions
+[String]: String-Functions
+[Video]: Video-Functions
