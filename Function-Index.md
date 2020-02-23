@@ -1,7 +1,7 @@
 
 ## [Cli Functions](Cli-Functions)
-
 Functions relating to the file [`cli.asm`](https://github.com/Joshua-Riek/SuccOS/blob/master/src/cli.asm)
+
 * [cliLoop](Cli-Functions#cliLoop) - Main loop for the command line interface
 * [doDir](Cli-Functions#doDir) - Command to show the contents of the a directory
 * [doRename](Cli-Functions#doRename) - Command to rename a file
@@ -17,8 +17,8 @@ Functions relating to the file [`cli.asm`](https://github.com/Joshua-Riek/SuccOS
 * [doRd](Cli-Functions#) - Command to remove a directory
 
 ## [Cmos Functions](Cmos-Functions)
-
 Functions relating to the file [`cmos.asm`](https://github.com/Joshua-Riek/SuccOS/blob/master/src/cmos.asm)
+
 * [cmosRead](Cmos-Functions#cmosRead) - Read the contents from a chosen CMOS register
 * [cmosWrite](Cmos-Functions#cmosWrite) - Write to the chosen CMOS register
 * [cmosReadDate](Cmos-Functions#cmosReadDate) - Get the system date from the CMOS
@@ -27,8 +27,8 @@ Functions relating to the file [`cmos.asm`](https://github.com/Joshua-Riek/SuccO
 * [bcd](Cmos-Functions#bcd) - Convert a value into a binary-coded decimal (BCD)
 
 ## [Disk Functions](Disk-Functions)
-
 Functions relating to the file [`disk.asm`](https://github.com/Joshua-Riek/SuccOS/blob/master/src/disk.asm)
+
 * [setupDisk](Disk-Functions#setupDisk) - Setup values for the bios paramater block
 * [readSectors](Disk-Functions#readSectors) - Read sectors from the disk
 * [writeSectors](Disk-Functions#writeSectors) - Write sectors to the disk
@@ -57,8 +57,8 @@ Functions relating to the file [`disk.asm`](https://github.com/Joshua-Riek/SuccO
 * [writeFile](Disk-Functions#writeFile) - Write data to a file
 
 ## [Fat Functions](Fat-Functions)
-
 Functions relating to the file [`fat.asm`](https://github.com/Joshua-Riek/SuccOS/blob/master/src/fat.asm)
+
 * [readClustersFAT12](Fat-Functions#readClustersFAT12) - Read the data from FAT12 clusters into memory
 * [readClustersFAT16](Fat-Functions#readClustersFAT16) - Read the data from FAT16 clusters into memory
 * [readClusters](Fat-Functions#readClusters) - Use FAT12 or FAT16, then read the clusters
@@ -70,13 +70,34 @@ Functions relating to the file [`fat.asm`](https://github.com/Joshua-Riek/SuccOS
 * [writeClusters](Fat-Functions#writeClusters) - Determine to use FAT12 or FAT16, then write the clusters
 
 ## [Kernel Functions](Kernel-Functions)
-
 Functions relating to the file [`kernel.asm`](https://github.com/Joshua-Riek/SuccOS/blob/master/src/kernel.asm)
+
 * [entryPoint](Kernel-Functions#entryPoint) - Primary entrypoint into the operating system
 
-## [Memory Functions](Memory-Functions)
+## [Keyboard Functions](Keyboard-Functions)
+Functions relating to the file [`keyboard.asm`](https://github.com/Joshua-Riek/SuccOS/blob/master/src/keyboard.asm)
 
+* [setupKbdCtrl](Keyboard-Functions#setupKbdCtrl) - Set my own kbd controller interrupt
+* [kbdCtrlRead](Keyboard-Functions#kbdCtrlRead) - Read a byte from the kbd controller
+* [kbdCtrlWrite](Keyboard-Functions#kbdCtrlWrite) - Send a byte to the kbd controller
+* [kbdCtrlSendCmd](Keyboard-Functions#kbdCtrlSendCmd) - Send a command to the kbd controller
+* [kbdCtrlSelfTest](Keyboard-Functions#kbdCtrlSelfTest) - Preform a kbd controller self test
+* [kbdCtrlSetLeds](Keyboard-Functions#kbdCtrlSetLeds) - Set the kbd leds
+* [kbdCtrlWaitUntillKey](Keyboard-Functions#kbdCtrlWaitUntillKey) - Wait untill a key is pressed
+* [kbdCtrlCaptureInput](Keyboard-Functions#kbdCtrlCaptureInput) - Get input from kbd and fill into buffer
+* [kbdCtrlHandler](Keyboard-Functions#kbdCtrlHandler) - Custom handler for the kbd controller 
+* [kbdEncSendCmd](Keyboard-Functions#kbdEncSendCmd) - Send a command to the kbd encoder
+* [scanToAscii](Keyboard-Functions#ScanToAscii) - Translate scan code to ascii and set flags
+* [kbdBiosFlushBuffer](Keyboard-Functions#kbdBiosFlushBuffer) - Flush key from BIOS kbd buffer
+* [kbdBiosCheckBuffer](Keyboard-Functions#kbdBiosCheckBuffer) - Check the BIOS kbd buffer for a key
+* [kbdBiosGetChar](Keyboard-Functions#kbdBiosGetChar) - Grab a char from the BIOS kbd buffer
+* [kbdBiosStoreKey](Keyboard-Functions#kbdBiosStoreKey) - Shove char into the BIOS kbd buffer
+* [kbdBiosWaitUntillKey](Keyboard-Functions#kbdBiosWaitUntillKey) - Wait untill a key is in the BIOS kbd buffer
+* [kbdBiosCaptureInput](Keyboard-Functions#kbdBiosCaptureInput) - Get input from BIOS kbd and fill into buffer
+
+## [Memory Functions](Memory-Functions)
 Functions relating to the file [`memory.asm`](https://github.com/Joshua-Riek/SuccOS/blob/master/src/memory.asm)
+
 * [setupMemory](Memory-Functions#setupMemory) - Get the inital low memory and allocate areas into the memory map
 * [memBytesToBlocks32](Memory-Functions#memBytesToBlocks32) - Calculate how many blocks from the size in bytes
 * [memBlockToAddress](Memory-Functions#memBlockToAddress) - Convert the block into a segment and offset address
@@ -90,8 +111,8 @@ Functions relating to the file [`memory.asm`](https://github.com/Joshua-Riek/Suc
 * [allocMemAddress](Memory-Functions#allocMemAddress) - Manually allocate an address into memory
 
 ## [Serial Functions](Serial-Functions)
-
 Functions relating to the file [`serial.asm`](https://github.com/Joshua-Riek/SuccOS/blob/master/src/serial.asm)
+
 * [initSerial](Serial-Functions#initSerial) - Setup the serial (com1) port
 * [writeSerial](Serial-Functions#writeSerial) - Write some data to the serial port
 * [readSerial](Serial-Functions#readSerial) - Read some data from the serial port
@@ -100,8 +121,8 @@ Functions relating to the file [`serial.asm`](https://github.com/Joshua-Riek/Suc
 
 
 ## [String Functions](String-Functions)
-
 Functions relating to the file [`string.asm`](https://github.com/Joshua-Riek/SuccOS/blob/master/src/string.asm)
+
 * [itoa](String-Functions#itoa) - Converts a 32-bit number and base to a string
 * [atoi](String-Functions#atoi) - Converts a string and base to a 16-bit number
 * [convertFilename83](String-Functions#convertFilename83) - Convert the filename into a fat formatted filename
@@ -113,8 +134,8 @@ Functions relating to the file [`string.asm`](https://github.com/Joshua-Riek/Suc
 * [charToUpper](String-Functions#charToUpper) - Convert an Acsii letter to a uppercase character
 
 ## [Video Functions](Video-Functions)
-
 Functions relating to the file [`video.asm`](https://github.com/Joshua-Riek/SuccOS/blob/master/src/video.asm)
+
 * [setupVideo](Video-Functions#setupVideo) - Get the cursor position from the BIOS, then save for use
 * [videoWriteChar](Video-Functions#videoWriteChar) - Write a character into video memory
 * [videoWriteStr](Video-Functions#videoWriteStr) - Write a string into video memory
