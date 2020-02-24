@@ -16,7 +16,6 @@
 * [String]
 * [Video]
 
-
 [Home]: Home
 [Getting Started]: Getting-Started
 [Releases]: https://github.com/Joshua-Riek/SuccOS/releases/
