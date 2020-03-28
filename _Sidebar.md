@@ -11,6 +11,7 @@
 * [Fat]
 * [Kernel]
 * [Keyboard]
+* [Math]
 * [Memory]
 * [Serial]
 * [String]
@@ -28,6 +29,7 @@
 [Fat]: Fat-Functions
 [Kernel]: Kernel-Functions
 [Keyboard]: Keyboard-Functions
+[Math]: Math-Functions
 [Memory]: Memory-Functions
 [Serial]: Serial-Functions
 [String]: String-Functions
